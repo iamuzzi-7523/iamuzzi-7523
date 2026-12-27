@@ -1,6 +1,6 @@
 # Hi, I'm Mohammed Uzair
 
-**B.Tech CS & IT '27 · Presidency University, Bengaluru · CGPA 7.87/10**
+**B.Tech CS & IT '27 · Presidency University, Bengaluru **
 
 4th Year (8th Semester) Computer Science and Information Technology undergraduate with no active backlogs, building across **AI/ML & NLP**, **Full-Stack Engineering**, and **Client-Side Security & Browser Automation**.
 
